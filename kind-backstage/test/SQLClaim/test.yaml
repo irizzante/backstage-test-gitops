@@ -1,0 +1,18 @@
+apiVersion: devopstoolkit.live/v1alpha1
+kind: SQLClaim
+metadata:
+  annotations:
+    terasky.backstage.io/source-info: '{"pushToGit":true,"gitBranch":"main","gitRepo":"github.com?owner=irizzante&repo=backstage-test-gitops","gitLayout":"cluster-scoped","basePath":"kind-backstage/test/SQLClaim"}'
+    terasky.backstage.io/add-to-catalog: 'true'
+    terasky.backstage.io/owner: group:default/test
+    terasky.backstage.io/system: test
+    terasky.backstage.io/source-file-url: https://github.com/irizzante/backstage-test-gitops/blob/main/kind-backstage/test/SQLClaim/test.yaml
+  name: test
+  namespace: test
+spec:
+  parameters:
+    secrets:
+      pushToStore: false
+    size: small
+  id: test
+  compositeDeletePolicy: Background
